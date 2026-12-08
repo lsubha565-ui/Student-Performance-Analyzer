@@ -94,4 +94,48 @@ cd Student-Performance-Analyzer
 ### 3. Run the application
 
 ```bash
-python
+python main.py
+
+### 4. Run Unit Tests
+
+```bash
+python -m unittest -v
+```
+
+## 💾 Data Storage
+
+- Student records are stored in a JSON file.
+- Performance reports are exported to CSV format.
+- The application uses Python's built-in `json` and `csv` modules.
+
+## 🧪 Testing
+
+Unit tests are implemented using Python's built-in `unittest` framework to verify:
+
+- Total marks calculation
+- Average marks calculation
+- Grade calculation
+- Pass result
+- Fail result
+
+## 🎯 Learning Outcomes
+
+Through this project, I gained practical experience in:
+
+- Python programming and problem-solving
+- Object-Oriented Programming concepts
+- File handling using JSON
+- CSV report generation
+- Exception handling
+- Writing unit tests
+- Organizing a Python project into reusable components
+
+## 👩‍💻 Author
+
+**MCA Student**
+
+Developed as a Python learning and portfolio project.
+
+---
+
+⭐ If you find this project useful, feel free to explore the source code and share your feedback.
