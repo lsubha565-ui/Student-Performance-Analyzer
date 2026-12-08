@@ -90,11 +90,11 @@ git clone https://github.com/YOUR_USERNAME/Student-Performance-Analyzer.git
 ```bash
 cd Student-Performance-Analyzer
 ```
-
-### 3. Run the application
+### 3. Run the Application
 
 ```bash
 python main.py
+```
 
 ### 4. Run Unit Tests
 
