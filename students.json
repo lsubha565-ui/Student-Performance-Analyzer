@@ -1,0 +1,14 @@
+[
+    {
+        "student_id": "20",
+        "name": "abi",
+        "age": 24,
+        "marks": {
+            "Python": 89.0,
+            "Java": 70.0,
+            "SQL": 25.0,
+            "Maths": 37.0,
+            "English": 56.0
+        }
+    }
+]
